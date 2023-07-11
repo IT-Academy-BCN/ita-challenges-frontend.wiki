@@ -51,7 +51,7 @@ Per a poder veure les solucions del repte d'altres participants l'usuari ha d'ha
 
 
 
-## <a name="aspectosTecnicos">Aspectes tècnics</a>
+## <a name="aspectostecnicos">Aspectes tècnics</a>
 
 
 L'API conté els següents endpoints:
