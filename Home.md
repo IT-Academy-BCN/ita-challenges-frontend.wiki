@@ -4,7 +4,7 @@ Welcome to the ita-challenges-frontend wiki!
 
 Ita Challenges és una pàgina de reptes de codi per a estudiants de la It Academy. L'objectiu és practicar codi mitjançant reptes que es divideixen per nivells de dificultat i tipus de llenguatge. Un cop escollit el repte, es mostrarà el detall d'aquest repte, l'editor de codi a on escriure la resposta, reptes relacionats i, un cop enviada la solució, es mostraran solucions a aquest repte realitzades per altre participants. Cada usuari rebrà una puntuació de la seva resposta i podrà fer un seguiment del seu progrés en el seu perfil.
 
-* [Aspectes funcionals](#aspectosFuncionales)
+* [Aspectes funcionals](#aspectosfuncionales)
 	- [Llistat de reptes](#llistatReptes)
 	- [Detall i opcions d'un repte](#detallRepte)
 
