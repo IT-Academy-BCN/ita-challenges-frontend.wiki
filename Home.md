@@ -6,7 +6,7 @@ Ita Challenges és una pàgina de reptes de codi per a estudiants de la It Acade
 
 * [Aspectes funcionals](#aspectosFuncionales)
 	- [Llistat de reptes](#llistatReptes)
-	- [Detall i opcions  d'un repte](#detallRepte)
+	- [Detall i opcions d'un repte](#detallRepte)
 
 * [Aspectes tècnics](#aspectostecnicos)
 	- [Diagrama Layout 'Ita Challenge'](#layout)
@@ -26,7 +26,7 @@ Aquest llistat també es pot ordenar per popularitat o data.
 
 ![StarterCopmonent](images/figma-starter.png)
 
-## <a name="detallRepte">Detall i opcions  d'un repte</a>
+## <a name="detallRepte">Detall i opcions d'un repte</a>
 
 En clicar un repte s'accedeix al detall d'aquest repte. Hi ha quatre pestanyes:
 
@@ -47,7 +47,7 @@ Per a poder veure les solucions del repte d'altres participants l'usuari ha d'ha
 
 ### <a name="layout">Diagrama Layout 'Ita Challenge'</a>
 
-![ITAChallengeLayout](images/layout_ITA_Challenge.png.png)
+![ITAChallengeLayout](images/layout_ITA_Challenge.png)
 
 
 
