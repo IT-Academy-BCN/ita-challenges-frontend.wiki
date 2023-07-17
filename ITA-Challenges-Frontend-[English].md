@@ -1,63 +1,72 @@
 # Ita Challenges Frontend
 
-Ita Challenges és una pàgina de reptes de codi per a estudiants de la It Academy. L'objectiu és practicar codi mitjançant reptes que es divideixen per nivells de dificultat i tipus de llenguatge. Un cop escollit el repte, es mostrarà el detall d'aquest repte, l'editor de codi a on escriure la resposta, reptes relacionats i, un cop enviada la solució, es mostraran solucions a aquest repte realitzades per altre participants. Cada usuari rebrà una puntuació de la seva resposta i podrà fer un seguiment del seu progrés en el seu perfil.
+Ita Challenges is a code challenges page for It Academy students. The goal is to practice code through challenges that are divided by difficulty levels and language type. Once the challenge has been chosen, the detail of this challenge will be shown, the code editor where to write the answer, related challenges and, once the solution has been submitted, solutions to this challenge will be shown by other participants. Each user will receive a score of their response and will be able to track their progress on their profile.
 
-* [Aspectes funcionals](#aspectosFuncionales)
-	- [Llistat de reptes](#llistatReptes)
-	- [Detall i opcions  d'un repte](#detallRepte)
+* [Functional aspects](#aspectosFuncionales)
+	- [List of challenges](#llistatReptes)
+	- [Detail and options of a challenge](#detallRepte)
 
-* [Aspectes tècnics](#aspectostecnicos)
-	- [Diagrama Layout 'Ita Challenge'](#layout)
+* [Technical aspects](#aspectostecnicos)
+	- [Layout diagram 'Ita Challenge'](#layout)
 
 
-## <a name="aspectosFuncionales">Aspectes funcionals</a>
 
-## <a name="llistatReptes">Llistat de reptes</a>
+    Functional aspects
+        List of challenges
+        Detail and options of a challenge
 
-A la pàgina de reptes, l'usuari pot accedir al llistat de reptes. 
-Aquests es poden filtrer en el menú lateral per:
-* Llenguatge: Javascript, Java, Python i PHP.
-* Dificultat: Fàcil, mitjà i difícil.
-* Progrès: No començats, Falta completar i Completats
+    Technical aspects
+        Layout diagram 'Ita Challenge'
 
-Aquest llistat també es pot ordenar per popularitat o data.
+
+## <a name="aspectosFuncionales">Functional aspects</a>
+
+## <a name="llistatReptes">List of challenges</a>
+
+On the Challenges page, the user can access the list of challenges. These can be filtered in the side menu by:
+
+* Language: Javascript, Java, Python i PHP.
+* Difficulty: Easy, medium and difficult.
+* Progress: Not Started, Missing Complete and Completed
+
+This listing can also be sorted by popularity or date.
 
 ![StarterCopmonent](images/figma-starter.png)
 
-## <a name="detallRepte">Detall i opcions  d'un repte</a>
+## <a name="detallRepte">Detail and options of a challenge</a>
 
-En clicar un repte s'accedeix al detall d'aquest repte. Hi ha quatre pestanyes:
+Clicking on a challenge gives access to the detail of this challenge. There are four tabs:
 
-* Detalls: Es mostra l'explicació del repte. quan s'ha fet login es mostra un editor de codi i mitjançat un bortò de check es mostra o s'amaga el text explicatiu.
+* Details: The explanation of the challenge is shown. When a login has been made, a code editor is displayed and the explanatory text is displayed or hidden by a check button.
 
-* Solucions: Es mostren solucions d'altres usuaris a aquest mateix repte.
+* Solutions: Solutions from other users to this same challenge are shown.
 
-* Recursos: S'ofereixen recursos que poden ajudar a la resolució del repte.
+* Resources: Resources are provided that can help solve the challenge.
 
-* Relacionat: Es mostren altres reptes amb característiques similars. 
+* Related: It shows other challenges with similar characteristics.
 
-Per a poder enviar la solució del repte s'ha de fer login o registrar-se si no s'ha fet previament.
+To be able to send the solution of the challenge you must login or register if it has not been done previously.
 
-Per a poder veure les solucions del repte d'altres participants l'usuari ha d'haver enviat previament la solució d'aquest repte.
+In order to be able to see the solutions of the challenge of other participants, the user must have previously sent the solution of this challenge.
 
 ![ChallengeCopmonent](images/figma-challenge.png)
 
 
-### <a name="layout">Diagrama Layout 'Ita Challenge'</a>
+### <a name="layout">Layout diagram 'Ita Challenge'</a>
 
 ![ITAChallengeLayout](images/layout_ITA_Challenge.png.png)
 
 
 
-## <a name="aspectosTecnicos">Aspectes tècnics</a>
+## <a name="aspectosTecnicos">Technical aspects</a>
 
 
-L'API conté els següents endpoints:
+L'API contains the following endpoints:
 
 
-### <a name="architecture">Arquitectura</a>
+### <a name="architecture">Architecture</a>
 
 
-### <a name="jerarquiaClases">Jerarquia de classes</a>
+### <a name="jerarquiaClases">Hierarchy of classes</a>
 
 
