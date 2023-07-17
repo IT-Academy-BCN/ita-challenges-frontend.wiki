@@ -24,7 +24,7 @@ Aquests es poden filtrer en el menú lateral per:
 
 Aquest llistat també es pot ordenar per popularitat o data.
 
-![StarterCopmonent](images/figma-starter.png)
+![StarterCopmonent](images/wiki/figma-starter.png)
 
 ## <a name="detallRepte">Detall i opcions d'un repte</a>
 
@@ -42,12 +42,12 @@ Per a poder enviar la solució del repte s'ha de fer login o registrar-se si no 
 
 Per a poder veure les solucions del repte d'altres participants l'usuari ha d'haver enviat previament la solució d'aquest repte.
 
-![ChallengeCopmonent](images/figma-challenge.png)
+![ChallengeCopmonent](images/wiki/figma-challenge.png)
 
 
 ### <a name="layout">Diagrama Layout 'Ita Challenge'</a>
 
-![ITAChallengeLayout](images/layout_ITA_Challenge.png)
+![ITAChallengeLayout](images/wiki/layout_ITA_Challenge.png)
 
 
 
