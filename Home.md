@@ -58,5 +58,5 @@ Per a poder veure les solucions del repte d'altres participants l'usuari ha d'ha
 L'API conté els següents endpoints:
 
 
-### <a name="architecture">Arquitectura</a>
+
 
