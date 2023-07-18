@@ -55,10 +55,3 @@ Para poder ver las soluciones del reto de otros participantes el usuario ha de h
 La API contiene los siguientes endpoints:
 
 
-### <a name="architecture">Arquitectura</a>
-
-
-### <a name="jerarquiaClases">Jerarquía de clases</a>
-
-
-
