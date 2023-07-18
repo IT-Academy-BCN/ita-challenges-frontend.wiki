@@ -47,7 +47,8 @@ Per a poder veure les solucions del repte d'altres participants l'usuari ha d'ha
 
 ### <a name="layout">Diagrama Layout 'Ita Challenge'</a>
 
-![ITAChallengeLayout](images/wiki/layout_ITA_Challenge.png)
+![new_layout_IT_challenge3](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/1706861/53a649f1-113d-43d9-a440-60a801cc2533)
+
 
 
 
