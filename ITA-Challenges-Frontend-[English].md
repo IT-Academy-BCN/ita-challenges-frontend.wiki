@@ -64,9 +64,3 @@ In order to be able to see the solutions of the challenge of other participants,
 L'API contains the following endpoints:
 
 
-### <a name="architecture">Architecture</a>
-
-
-### <a name="jerarquiaClases">Hierarchy of classes</a>
-
-
