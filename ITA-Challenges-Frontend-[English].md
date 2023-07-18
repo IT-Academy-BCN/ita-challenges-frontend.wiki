@@ -54,7 +54,7 @@ In order to be able to see the solutions of the challenge of other participants,
 
 ### <a name="layout">Layout diagram 'Ita Challenge'</a>
 
-![ITAChallengeLayout](images/wiki/layout_ITA_Challenge.png.png)
+![new_layout_IT_challenge3](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/1706861/53a649f1-113d-43d9-a440-60a801cc2533)
 
 
 
