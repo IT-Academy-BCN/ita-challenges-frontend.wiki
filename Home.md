@@ -60,9 +60,3 @@ L'API conté els següents endpoints:
 
 ### <a name="architecture">Arquitectura</a>
 
-
-### <a name="jerarquiaClases">Jerarquia de classes</a>
-
-
-
-
