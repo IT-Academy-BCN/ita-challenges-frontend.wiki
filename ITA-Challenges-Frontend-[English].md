@@ -57,10 +57,3 @@ In order to be able to see the solutions of the challenge of other participants,
 ![new_layout_IT_challenge3](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/1706861/53a649f1-113d-43d9-a440-60a801cc2533)
 
 
-
-## <a name="aspectosTecnicos">Technical aspects</a>
-
-
-L'API contains the following endpoints:
-
-
