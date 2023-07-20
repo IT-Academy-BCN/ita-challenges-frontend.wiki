@@ -48,10 +48,3 @@ Para poder ver las soluciones del reto de otros participantes el usuario ha de h
 ![new_layout_IT_challenge3](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/1706861/53a649f1-113d-43d9-a440-60a801cc2533)
 
 
-
-## <a name="aspectosTecnicos">Aspectos técnicos</a>
-
-
-La API contiene los siguientes endpoints:
-
-
