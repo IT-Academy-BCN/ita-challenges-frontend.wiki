@@ -12,7 +12,7 @@ Ita Challenges es una pagina de retos de código para estudiantes de la It Acade
 
 ## <a name="aspectosFuncionales">Aspectos funcionales</a>
 
-## <a name="llistatReptes">Listado de reptes</a>
+## <a name="llistatReptes">Listado de retos</a>
 
 En la página de retos, el usuario puede acceder al listado de retos. 
 Estos se pueden filtrar en el menú lateral por:
@@ -24,7 +24,7 @@ Este listado también se puede ordenar por popularidad o fecha.
 
 ![StarterCopmonent](images/wiki/figma-starter.png)
 
-## <a name="detallRepte">Detall i opcions  d'un repte</a>
+## <a name="detallRepte">Detalle y opciones de un reto</a>
 
 Al clicar un reto se accede al detalle de este reto. Hay cuatro pestañas:
 
