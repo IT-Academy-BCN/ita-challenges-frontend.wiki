@@ -22,7 +22,7 @@ Estos se pueden filtrar en el menú lateral por:
 
 Este listado también se puede ordenar por popularidad o fecha.
 
-![StarterCopmonent](images/wiki/figma-starter.png)
+![figma-starter](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/1706861/17b9cccf-9684-4e64-b9ea-64079f25b8d2)
 
 ## <a name="detallRepte">Detalle y opciones de un reto</a>
 
@@ -40,7 +40,7 @@ Para poder enviar la solución del reto se ha de hacer login o registrarse si no
 
 Para poder ver las soluciones del reto de otros participantes el usuario ha de haber enviado previamente la solución de este reto.
 
-![ChallengeCopmonent](images/wiki/figma-challenge.png)
+![figma-challenge](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/1706861/ad33bcc5-4949-42d8-b39a-34c0b3b799da)
 
 
 ### <a name="layout">Diagrama Layout 'Ita Challenge'</a>
