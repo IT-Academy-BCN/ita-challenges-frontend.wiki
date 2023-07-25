@@ -31,7 +31,7 @@ On the Challenges page, the user can access the list of challenges. These can be
 
 This listing can also be sorted by popularity or date.
 
-![StarterCopmonent](images/wiki/figma-starter.png)
+![figma-starter](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/1706861/17b9cccf-9684-4e64-b9ea-64079f25b8d2)
 
 ## <a name="detallRepte">Detail and options of a challenge</a>
 
@@ -49,7 +49,7 @@ To be able to send the solution of the challenge you must login or register if i
 
 In order to be able to see the solutions of the challenge of other participants, the user must have previously sent the solution of this challenge.
 
-![ChallengeCopmonent](images/wiki/figma-challenge.png)
+![figma-challenge](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/1706861/ad33bcc5-4949-42d8-b39a-34c0b3b799da)
 
 
 ### <a name="layout">Layout diagram 'Ita Challenge'</a>
