@@ -42,7 +42,7 @@ Per a poder enviar la solució del repte s'ha de fer login o registrar-se si no 
 
 Per a poder veure les solucions del repte d'altres participants l'usuari ha d'haver enviat previament la solució d'aquest repte.
 
-![ChallengeCopmonent](images/wiki/figma-challenge.png)
+![ChallengeComponent](images/wiki/figma-challenge.png)
 
 ![figma-challenge](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/1706861/ad33bcc5-4949-42d8-b39a-34c0b3b799da)
 
@@ -60,7 +60,7 @@ Per a poder veure les solucions del repte d'altres participants l'usuari ha d'ha
 
 L'API conté els següents endpoints:
 
-[endpoints.xlsx](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/12181889/endpoints.xlsx)
+[endpoints.xlsx](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/12595020/endpoints.xlsx)
 
 You can consult the JSON schemas in/out at:
 
