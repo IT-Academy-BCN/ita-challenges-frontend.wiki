@@ -1,4 +1,3 @@
-Welcome to the ita-challenges-frontend wiki!
 
 # Ita Challenges Frontend
 
@@ -10,6 +9,7 @@ Ita Challenges és una pàgina de reptes de codi per a estudiants de la It Acade
 
 * [Aspectes tècnics](#aspectostecnicos)
 	- [Diagrama Layout 'Ita Challenge'](#layout)
+
 
 
 ## <a name="aspectosFuncionales">Aspectes funcionals</a>
