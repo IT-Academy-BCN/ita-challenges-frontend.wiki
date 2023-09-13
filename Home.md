@@ -10,7 +10,7 @@ Ita Challenges és una pàgina de reptes de codi per a estudiants de la It Acade
 * [Aspectes tècnics](#aspectostecnicos)
 	- [Diagrama Layout 'Ita Challenge'](#layout)
 
-
+Design are available at https://www.figma.com/file/ScWpDKxEB3wEGbztXMSJO3/Projectes-IT-Academy?type=design&node-id=559-2230&mode=design
 
 ## <a name="aspectosFuncionales">Aspectes funcionals</a>
 
