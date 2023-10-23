@@ -60,7 +60,7 @@ Per a poder veure les solucions del repte d'altres participants l'usuari ha d'ha
 
 L'API conté els següents endpoints:
 
-[[endpoints.xlsx](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/12595020/endpoints.xlsx)](https://dev.api.itadirectory.eurecatacademy.org/api/v1/api-docs)
+[endpoints.xlsx](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/13069088/endpoints.xlsx)
 
 
 
