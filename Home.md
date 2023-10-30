@@ -64,6 +64,8 @@ L'API conté els següents endpoints:
 
 
 
+
+
 You can consult the JSON schemas in/out at:
 
 * [data-challenge.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/12105218/data-challenge.out.txt)
@@ -72,7 +74,7 @@ You can consult the JSON schemas in/out at:
 
 * [solution.challenges.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/12105220/solution.challenges.txt)
 
-* [solution.user.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/12105221/solution.user.txt)
+* [solution.user.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/13205509/solution.user.txt)
 
 * [solutions.user.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/12105222/solutions.user.txt)
 
