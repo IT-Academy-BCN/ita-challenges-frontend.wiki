@@ -67,7 +67,7 @@ You can consult the JSON schemas in/out at:
 
 * [challenge.test.params.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/13296008/challenge.test.params.out.txt)
 
-* [data-challenge.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/13296009/data-challenge.out.txt)
+* [challenge.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/13499831/challenge.out.txt)
 
 * [languages.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/13296011/languages.out.txt)
 
