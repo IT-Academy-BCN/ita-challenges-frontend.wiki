@@ -60,10 +60,12 @@ Per a poder veure les solucions del repte d'altres participants l'usuari ha d'ha
 
 L'API conté els següents endpoints:
 
-[endpoints.xlsx](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/14010589/endpoints.xlsx)
+[endpoints.xlsx](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/14095543/endpoints.xlsx)
 
 
 You can consult the JSON schemas in/out at:
+
+* [auth.validate.in.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/14095550/auth.validate.in.txt)
 
 * [challenge.test.params.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/13296008/challenge.test.params.out.txt)
 
