@@ -7,7 +7,6 @@ Nueva estructura:
 
 - Code Overview 
     - Estructura de folding, modulos , etc
-    - 
 
 Coding Guidelines (see README Guidelines)
 
