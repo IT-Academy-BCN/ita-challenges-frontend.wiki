@@ -1,3 +1,35 @@
+Nueva estructura:
+
+- Introduccion
+- Getting Started 
+    - Versiones empleadas
+    - See README para instalación, etc
+
+- Code Overview 
+    - Estructura de folding, modulos , etc
+    - 
+
+Coding Guidelines (see README Guidelines)
+
+- Components
+    - Análisis de distintos componentes
+
+- Services
+
+- Interceptors
+
+- Helpers
+
+- Testing (see README.md)
+
+- Deployment (see README.md)
+
+- FAQs (see README.md)
+
+
+
+<hr>
+
 # Ita Challenges Frontend
 
 Ita Challenges es una pagina de retos de código para estudiantes de la It Academy. El objetivo es practicar código mediante retos que se dividen por niveles de dificultad y tipo de lenguaje. Una vez elegido el reto, se mostrará el detalle de este reto, el editor de código dónde escribir la respuesta, retos relacionados y, una vez enviada la solución, se mostraran soluciones a este reto realizadas por otros participantes. Cada usuario recibirá una puntuación de su respuesta y podrá hacer un seguimiento de su progreso en su perfil.
