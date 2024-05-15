@@ -19,6 +19,11 @@ Coding Guidelines (see README Guidelines)
 
 - Helpers
 
+- API's consumidas
+    - ITA-Challenges
+    - ITA-Wiki
+    - ITA-SSO
+
 - Testing (see README.md)
 
 - Deployment (see README.md)
