@@ -16,7 +16,7 @@ Los procedimientos para realizar la instalación están detallados en el siguien
 
 <hr>
 
-# Nueva estructura:
+# Nueva estructura para la WIKI:
 
 - Introduccion
 - Getting Started (Instalación y Configuración)
