@@ -1,3 +1,10 @@
+# ITA Challenges Frontend Wiki
+
+ITA Challenges es una aplicación de la plataforma educativa IT Academy, creada para que los alumnos accedan a retos de programación, participen en actividades educativas y sigan su progreso, con el objetivo de mejorar sus habilidades de programación. Desarrollada por Junios Developers de IT Academy, la aplicación ofrece una interfaz intuitiva y eficiente.
+
+Esta herramienta está dirigida a desarrolladores y otros profesionales de la comunidad IT Academy, incluidos alumnos que buscan perfeccionar sus habilidades y mentores que proporcionan orientación y feedback. ITA Challenges fomenta el aprendizaje continuo y el desarrollo técnico a través de retos estructurados por niveles de dificultad y tipo de lenguaje.
+<hr>
+
 Nueva estructura:
 
 - Introduccion
