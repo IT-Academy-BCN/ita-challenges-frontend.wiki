@@ -1,14 +1,28 @@
+ITA Challenges es una aplicación de la plataforma educativa IT Academy, diseñada para que los alumnos accedan a retos de programación, participen en actividades educativas y sigan su progreso, con el propósito de mejorar sus habilidades de programación. Desarrollada por Juniors Developers de IT Academy, la aplicación ofrece una interfaz intuitiva y eficiente.
 
-ITA Challenges es una aplicación de la plataforma educativa IT Academy, creada para que los alumnos accedan a retos de programación, participen en actividades educativas y sigan su progreso, con el objetivo de mejorar sus habilidades de programación. Desarrollada por Juniors Developers de IT Academy, la aplicación ofrece una interfaz intuitiva y eficiente.
-
-Esta herramienta está dirigida a desarrolladores y otros profesionales de la comunidad IT Academy, incluidos alumnos que buscan perfeccionar sus habilidades y mentores que proporcionan orientación y feedback. ITA Challenges fomenta el aprendizaje continuo y el desarrollo técnico a través de retos estructurados por niveles de dificultad y tipo de lenguaje.
+Esta herramienta está dirigida a desarrolladores y otros profesionales de la comunidad IT Academy, incluyendo a alumnos que buscan perfeccionar sus habilidades y a mentores que proporcionan orientación y feedback. ITA Challenges fomenta el aprendizaje continuo y el desarrollo técnico a través de desafíos estructurados por niveles de dificultad y tipo de lenguaje.
 <hr>
 
 ## Instalación y Configuración
+
 ### Instalación
-Los procedimientos para realizar la instalación están detallados en el siguiente enlace [enlace](https://github.com/IT-Academy-BCN/ita-challenges-frontend).
+
+Los procedimientos para llevar a cabo la instalación están detallados en el siguiente [enlace](https://github.com/IT-Academy-BCN/ita-challenges-frontend).
 
 ### Configuración
+
+Entre las principales herramientas y dependencias utilizadas se encuentran las siguientes:
+
+- [Angular CLI](https://angular.io/cli) versión 17.1.2.
+- [Node.js](https://nodejs.org/) versión 20.10.0.
+- [npm](https://www.npmjs.com/) versión 10.2.3.
+- [TypeScript](https://www.typescriptlang.org/) versión 5.2.2.
+- [Bootstrap](https://getbootstrap.com/) versión 5.2.3.
+- [Codemirror](https://codemirror.net/) versión 6.0.1.
+- [Ngx-cookie-service](https://www.npmjs.com/package/ngx-cookie-service) versión 17.1.0.
+- [Jest](https://jestjs.io/) versión 29.5.0.
+
+Para más detalles sobre las dependencias específicas y sus versiones, consulta el archivo [package.json](https://github.com/IT-Academy-BCN/ita-challenges-frontend) del proyecto.
 
 
 ## Estructura del Proyecto
