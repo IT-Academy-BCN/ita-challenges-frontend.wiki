@@ -5,6 +5,8 @@ ITA Challenges es una aplicación de la plataforma educativa IT Academy, creada 
 Esta herramienta está dirigida a desarrolladores y otros profesionales de la comunidad IT Academy, incluidos alumnos que buscan perfeccionar sus habilidades y mentores que proporcionan orientación y feedback. ITA Challenges fomenta el aprendizaje continuo y el desarrollo técnico a través de retos estructurados por niveles de dificultad y tipo de lenguaje.
 <hr>
 
+## Instalación y Configuración
+
 Nueva estructura:
 
 - Introduccion
