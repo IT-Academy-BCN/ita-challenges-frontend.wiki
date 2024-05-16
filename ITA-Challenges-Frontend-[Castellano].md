@@ -8,17 +8,22 @@ Esta herramienta está dirigida a desarrolladores y otros profesionales de la co
 ### Instalación
 Los procedimientos para realizar la instalación están detallados en el siguiente enlace [enlace](https://github.com/IT-Academy-BCN/ita-challenges-frontend)
 
+### Configuración
+
+
+## Estructura del Proyecto
+
 
 <hr>
 
 # Nueva estructura:
 
 - Introduccion
-- Getting Started 
+- Getting Started (Instalación y Configuración)
     - Versiones empleadas
     - See README para instalación, etc
 
-- Code Overview 
+- Code Overview (Estructura del Proyecto)
     - Estructura de folding, modulos , etc
 
 Coding Guidelines (see README Guidelines)
