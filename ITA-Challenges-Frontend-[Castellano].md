@@ -64,13 +64,12 @@ Las directrices de codificación para el proyecto ITA Challenges se encuentran d
 
 Para obtener detalles sobre las pruebas del proyecto ITA Challenges , te recomendamos revisar el archivo [README.md](https://github.com/IT-Academy-BCN/ita-challenges-frontend).
 
----
 
 ## Deployment
 
 Encuentra instrucciones detalladas sobre cómo desplegar la aplicación ITA Challenges en el archivo [README.md](https://github.com/IT-Academy-BCN/ita-challenges-frontend).
 
----
+
 
 ## FAQs
 
