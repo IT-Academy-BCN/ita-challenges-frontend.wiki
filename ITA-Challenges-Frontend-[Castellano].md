@@ -33,7 +33,14 @@ Las directrices de codificación para el proyecto ITA Challenges se encuentran d
 
 
 ## Estructura del Proyecto
+ITA Challenges se ha basado en un layout que cumple con los estándares del desarrollo web y ha sido creado con una arquitectura escalable.
 
+### Diagrama Layout 'ITA Challenges
+A continuación se representa la estructura y disposición de los componentes clave de la aplicación:
+![new_layout_IT_challenge3](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/1706861/53a649f1-113d-43d9-a440-60a801cc2533)
+
+### Arquitectura 'ITA Challenges
+En el siguiente gráfico se detallan los elementos que conforman la aplicación:
 
 ## Components (Joaquin)
   - Análisis de distintos componentes
