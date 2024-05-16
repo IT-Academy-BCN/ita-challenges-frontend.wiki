@@ -69,7 +69,7 @@ En el siguiente gráfico se detallan los elementos que conforman la aplicación:
 
 ## Testing
 
-Para obtener detalles sobre las pruebas del proyecto ITA Challenges , te recomendamos revisar el archivo [README.md](https://github.com/IT-Academy-BCN/ita-challenges-frontend).
+Para obtener detalles sobre las pruebas del proyecto ITA Challenges, se puede revisar el archivo [README.md](https://github.com/IT-Academy-BCN/ita-challenges-frontend).
 
 
 ## Deployment
