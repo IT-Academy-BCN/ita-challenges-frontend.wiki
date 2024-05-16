@@ -3,6 +3,7 @@ ITA Challenges es una aplicación de la plataforma educativa IT Academy, diseña
 Esta herramienta está dirigida a desarrolladores y otros profesionales de la comunidad IT Academy, incluyendo a alumnos que buscan perfeccionar sus habilidades y a mentores que proporcionan orientación y feedback. ITA Challenges fomenta el aprendizaje continuo y el desarrollo técnico a través de desafíos estructurados por niveles de dificultad y tipo de lenguaje.
 <hr>
 
+
 ## Instalación y Configuración
 
 ### Instalación
@@ -25,7 +26,55 @@ Entre las principales herramientas y dependencias utilizadas se encuentran las s
 Para más detalles sobre las dependencias específicas y sus versiones, consulta el archivo [package.json](https://github.com/IT-Academy-BCN/ita-challenges-frontend) del proyecto.
 
 
+## Directrices de Codificación
+
+Las directrices de codificación para el proyecto ITA Challenges se encuentran detalladas en el archivo [GUIDELINES_ES.md](https://github.com/IT-Academy-BCN/ita-challenges-frontend/blob/develop/GUIDELINES_ES.md).
+
+
+
 ## Estructura del Proyecto
+
+
+## Components (Joaquin)
+  - Análisis de distintos componentes
+
+
+## Services
+
+
+## Interceptors (Eli)
+
+
+## Helpers (Eli)
+
+## API's consumidas (Francesc)
+  - ITA-Challenges
+      
+    Permite obtener los retos de programación, asi como aportar y validar las soluciones propuestas por los usuarios. Puedes encontrar más información sobre esta API en el siguiente [enlace](http://dev.ita-challenges.eurecatacademy.org:9080/swagger-ui/index.html?urls.primaryName=Challenge%20OpenAPI%20Definition).
+
+  - ITA-Wiki
+      
+    [enlace](https://dev.itawiki.eurecatacademy.org/api/v1/api-docs).
+
+  - ITA-SSO
+
+
+
+## Testing
+
+Para obtener detalles sobre las pruebas del proyecto ITA Challenges , te recomendamos revisar el archivo [README.md](https://github.com/IT-Academy-BCN/ita-challenges-frontend).
+
+---
+
+## Deployment
+
+Encuentra instrucciones detalladas sobre cómo desplegar la aplicación ITA Challenges en el archivo [README.md](https://github.com/IT-Academy-BCN/ita-challenges-frontend).
+
+---
+
+## FAQs
+
+Explora respuestas a preguntas frecuentes sobre el proyecto ITA Challenges en el archivo [README.md](https://github.com/IT-Academy-BCN/ita-challenges-frontend).
 
 
 <hr>
