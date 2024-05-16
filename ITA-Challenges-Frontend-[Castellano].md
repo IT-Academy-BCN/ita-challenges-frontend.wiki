@@ -6,7 +6,7 @@ Esta herramienta está dirigida a desarrolladores y otros profesionales de la co
 
 ## Instalación y Configuración
 ### Instalación
-Los procedimientos para realizar la instalación están detallados en el siguiente enlace [enlace](https://github.com/IT-Academy-BCN/ita-challenges-frontend)
+Los procedimientos para realizar la instalación están detallados en el siguiente enlace [enlace](https://github.com/IT-Academy-BCN/ita-challenges-frontend).
 
 ### Configuración
 
