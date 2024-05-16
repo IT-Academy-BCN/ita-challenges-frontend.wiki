@@ -38,7 +38,10 @@ Coding Guidelines (see README Guidelines)
 - Helpers
 
 - API's consumidas
-    - ITA-Challenges
+    - ITA-Challenges:
+      Permite obtener los retos de programación, asi como aportar y validar las soluciones que los usuarios proponen.
+      ## http://dev.ita-challenges.eurecatacademy.org:9080/swagger-ui/index.html?urls.primaryName=Challenge%20OpenAPI%20Definition
+
     - ITA-Wiki
     - ITA-SSO
 
