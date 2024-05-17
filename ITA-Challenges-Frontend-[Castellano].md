@@ -41,7 +41,10 @@ A continuación se representa la estructura y disposición de los componentes cl
 
 ### Arquitectura 'ITA Challenges
 En el siguiente gráfico se detallan los elementos que conforman la aplicación:
-![Arquitectura-'ITA-Challenges](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/113106963/afcf35b4-8e6b-49d2-8879-3ccdebc85e9b)
+<div align="center">
+![Arquitectura-'ITA-Challenges](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/113106963/30ac7356-146e-4364-93e3-11fd9d62a8f7)
+
+</div>
 
 ## Components (Joaquin)
   - Análisis de distintos componentes
