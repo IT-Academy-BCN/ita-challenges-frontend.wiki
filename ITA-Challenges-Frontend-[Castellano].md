@@ -1,14 +1,15 @@
+## Challenge Project
 ITA Challenges es una aplicación de la plataforma educativa IT Academy, diseñada para que los alumnos accedan a retos de programación, participen en actividades educativas y sigan su progreso, con el propósito de mejorar sus habilidades de programación. Desarrollada por Juniors Developers de IT Academy, la aplicación ofrece una interfaz intuitiva y eficiente.
 
 Esta herramienta está dirigida a desarrolladores y otros profesionales de la comunidad IT Academy, incluyendo a alumnos que buscan perfeccionar sus habilidades y a mentores que proporcionan orientación y feedback. ITA Challenges fomenta el aprendizaje continuo y el desarrollo técnico a través de retos estructurados por niveles de dificultad y tipo de lenguaje.
 <hr>
 
 
-## Instalación y Configuración
 
 ### Instalación
 
 Los procedimientos para llevar a cabo la instalación están detallados en el siguiente [enlace](https://github.com/IT-Academy-BCN/ita-challenges-frontend).
+
 
 ### Configuración
 
@@ -26,41 +27,42 @@ Entre las principales herramientas y dependencias utilizadas se encuentran las s
 Para más detalles sobre las dependencias específicas y sus versiones, consulta el archivo [package.json](https://github.com/IT-Academy-BCN/ita-challenges-frontend) del proyecto.
 
 
-## Directrices de Codificación
+### Directrices de Codificación
 
 Las directrices de codificación para el proyecto ITA Challenges se encuentran detalladas en el archivo [GUIDELINES_ES.md](https://github.com/IT-Academy-BCN/ita-challenges-frontend/blob/develop/GUIDELINES_ES.md).
 
 
-
-## Estructura del Proyecto
+### Estructura del Proyecto
 ITA Challenges se ha basado en un layout que cumple con los estándares del desarrollo web y ha sido creado con una arquitectura escalable.
 
-### Diagrama Layout 'ITA Challenges
+#### 1. Diagrama Layout 'ITA Challenges
 A continuación se representa la estructura y disposición de los componentes clave de la aplicación:
 ![new_layout_IT_challenge3](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/1706861/53a649f1-113d-43d9-a440-60a801cc2533)
 
-### Arquitectura 'ITA Challenges
+
+#### 2. Arquitectura 'ITA Challenges
 En el siguiente gráfico se detallan los elementos que conforman la aplicación:
 <div align="center">
 
+![Arquitectura-'ITA-Challenges](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/113106963/d83174c5-5f4d-4bea-9bea-6d95a914db7a)
 
-![Arquitectura-'ITA-Challenges](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/113106963/4019e43c-374e-4048-859e-6ae00f8cdb5c)
 
 </div>
 
-## Components (Joaquin)
+
+### Components (Joaquin)
   - Análisis de distintos componentes
 
 
-## Services
+### Services
 
 
-## Interceptors (Eli)
+### Interceptors (Eli)
 
 
-## Helpers (Eli)
+### Helpers (Eli)
 
-## API's consumidas (Francesc)
+### API's consumidas (Francesc)
   - ITA-Challenges
       
     Permite obtener los retos de programación, asi como aportar y validar las soluciones propuestas por los usuarios. Puedes encontrar más información sobre esta API en el siguiente [enlace](http://dev.ita-challenges.eurecatacademy.org:9080/swagger-ui/index.html?urls.primaryName=Challenge%20OpenAPI%20Definition).
@@ -73,18 +75,18 @@ En el siguiente gráfico se detallan los elementos que conforman la aplicación:
 
 
 
-## Testing
+### Testing
 
 Para obtener detalles sobre las pruebas del proyecto ITA Challenges, se puede revisar el archivo [README.md](https://github.com/IT-Academy-BCN/ita-challenges-frontend).
 
 
-## Deployment
+### Deployment
 
 Encuentra instrucciones detalladas sobre cómo desplegar la aplicación ITA Challenges en el archivo [README.md](https://github.com/IT-Academy-BCN/ita-challenges-frontend).
 
 
 
-## FAQs
+### FAQs
 
 Explora respuestas a preguntas frecuentes sobre el proyecto ITA Challenges en el archivo [README.md](https://github.com/IT-Academy-BCN/ita-challenges-frontend).
 
