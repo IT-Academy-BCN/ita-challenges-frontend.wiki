@@ -63,15 +63,15 @@ En el siguiente gráfico se detallan los elementos que conforman la aplicación:
 ### Helpers (Eli)
 
 ### API's consumidas (Francesc)
-  - ITA-Challenges
+  **- ITA-Challenges**
       
     Permite obtener los retos de programación, asi como aportar y validar las soluciones propuestas por los usuarios. Puedes encontrar más información sobre esta API en el siguiente [enlace](http://dev.ita-challenges.eurecatacademy.org:9080/swagger-ui/index.html?urls.primaryName=Challenge%20OpenAPI%20Definition).
 
-  - ITA-Wiki
+  **- ITA-Wiki**
       
     [enlace](https://dev.itawiki.eurecatacademy.org/api/v1/api-docs).
 
-  - ITA-SSO
+  **- ITA-SSO**
 
 
 
