@@ -37,6 +37,7 @@ ITA Challenges se ha basado en un layout que cumple con los estándares del desa
 
 #### 1. Diagrama Layout 'ITA Challenges
 A continuación se representa la estructura y disposición de los componentes clave de la aplicación:
+
 ![new_layout_IT_challenge3](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/1706861/53a649f1-113d-43d9-a440-60a801cc2533)
 
 
@@ -44,8 +45,7 @@ A continuación se representa la estructura y disposición de los componentes cl
 En el siguiente gráfico se detallan los elementos que conforman la aplicación:
 <div align="center">
 
-![Arquitectura-'ITA-Challenges](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/113106963/d83174c5-5f4d-4bea-9bea-6d95a914db7a)
-
+![Arquitectura-'ITA-Challenges](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/113106963/2ee7e211-4596-47f6-84a4-da217383b297)
 
 </div>
 
@@ -63,15 +63,15 @@ En el siguiente gráfico se detallan los elementos que conforman la aplicación:
 ### Helpers (Eli)
 
 ### API's consumidas (Francesc)
-  **- ITA-Challenges**
+  - **ITA-Challenges**
       
     Permite obtener los retos de programación, asi como aportar y validar las soluciones propuestas por los usuarios. Puedes encontrar más información sobre esta API en el siguiente [enlace](http://dev.ita-challenges.eurecatacademy.org:9080/swagger-ui/index.html?urls.primaryName=Challenge%20OpenAPI%20Definition).
 
-  **- ITA-Wiki**
+  - **ITA-Wiki**
       
     [enlace](https://dev.itawiki.eurecatacademy.org/api/v1/api-docs).
 
-  **- ITA-SSO**
+  - **ITA-SSO**
 
 
 
@@ -179,5 +179,4 @@ Para poder ver las soluciones del reto de otros participantes el usuario ha de h
 ### <a name="layout">Diagrama Layout 'Ita Challenge'</a>
 
 ![new_layout_IT_challenge3](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/1706861/53a649f1-113d-43d9-a440-60a801cc2533)
-
 
