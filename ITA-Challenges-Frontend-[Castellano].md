@@ -67,10 +67,8 @@ Para más detalles sobre las dependencias específicas y sus versiones, consulta
 Las directrices de codificación para el proyecto ITA Challenges se encuentran detalladas en el archivo [GUIDELINES_ES.md](https://github.com/IT-Academy-BCN/ita-challenges-frontend/blob/develop/GUIDELINES_ES.md).
 
 
-### Estructura del Proyecto
 
-
-#### Arquitectura 'ITA Challenges'
+### Arquitectura 'ITA Challenges'
 En el siguiente gráfico se detallan los elementos que conforman la aplicación:
 <div align="center">
 
