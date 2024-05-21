@@ -53,7 +53,7 @@ Per a més detalls sobre les dependències específiques i les seves versions, c
 
 ### Directrius de Codificació
 
-Les directrius de codificació per al projecte ITA Challenges es troben detallades a l'arxiu [GUIDELINES_ES.md](https://github.com/IT-Academy-BCN/ita-challenges-frontend/blob/develop/GUIDELINES_ES.md).
+Les directrius de codificació per al projecte ITA Challenges es troben detallades a l'arxiu [GUIDELINES_CA.md](https://github.com/IT-Academy-BCN/ita-challenges-frontend/blob/develop/GUIDELINES_CA.md).
 
 ### Arquitectura 'ITA Challenges'
 
