@@ -67,22 +67,6 @@ Aquest projecte es basa en una arquitectura de components. Cada component té la
 
 #### StarterComponent
 
-El `StarterComponent` es troba a l'arxiu `starter.component.ts`. És responsable de la funcionalitat inicial de l'aplicació i gestiona la lògica principal de la pàgina d'inici.
-
-**_Funcionalitat_**
-
-El `StarterComponent` s'encarrega de la gestió dels desafiaments (challenges) a l'aplicació. Aquest component interactua amb el servei `StarterService` per obtenir els desafiaments i gestionar la paginació dels mateixos.
-
-A més, aquest component també gestiona la funcionalitat de filtratge dels desafiaments. Els filtres es gestionen a través del component `FiltersModalComponent`, que s'obre quan es crida el mètode `openModal()`.
-
-#### ChallengeComponent
-
-El component `ChallengeComponent` es troba a l'arxiu `challenge.component.ts`. S'encarrega de gestionar i presentar els detalls d'un desafiament específic a l'aplicació.
-
-**_Funcionalitat_**
-
-El propòsit principal de `ChallengeComponent` és carregar i mostrar els detalls d'un desafiament específic. Això inclou informació com el títol del desafiament
-
 El `StarterComponent` es troba al fitxer `starter.component.ts`. És responsable de la funcionalitat inicial de l'aplicació i maneja la lògica principal de la pàgina d'inici.
 
  **_Funcionalitat_**
