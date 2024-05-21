@@ -1,8 +1,8 @@
-## Projecte de Desafiament
+## Ita Challenge
 
 ITA Challenges és una aplicació de la plataforma educativa IT Academy, dissenyada perquè els alumnes accedeixin a reptes de programació, participin en activitats educatives i segueixin el seu progrés, amb la finalitat de millorar les seves habilitats de programació. Desenvolupada pels Juniors Developers de IT Academy, l'aplicació ofereix una interfície intuitiva i eficient.
 
-Aquesta eina està dirigida a desenvolupadors i altres professionals de la comunitat IT Academy, incloent-hi alumnes que busquen perfeccionar les seves habilitats i mentors que proporcionen orientació i feedback. ITA Challenges fomenta l'aprenentatge continu i el desenvolupament tècnic a través de desafiaments estructurats per nivells de dificultat i tipus de llenguatge.
+Aquesta eina està dirigida a desenvolupadors i altres professionals de la comunitat IT Academy, incloent-hi alumnes que busquen perfeccionar les seves habilitats i mentors que proporcionen orientació i feedback. ITA Challenges fomenta l'aprenentatge continu i el desenvolupament tècnic a través de reptes estructurats per nivells de dificultat i tipus de llenguatge.
 
 ---
 
@@ -10,27 +10,27 @@ Aquesta eina està dirigida a desenvolupadors i altres professionals de la comun
 
 Per a més detalls sobre els aspectes funcionals de l'aplicació, estan detallats en el següent enllaç: [Disseny a Figma](https://www.figma.com/design/DynJHHUlOiqx3F5h9dtvAW/Projectes-IT-Academy?node-id=0-1&t=O8rjQCWiqog7cQn8-0).
 
-#### 1. Llistat de Desafiament
+#### 1. Llistat de Reptes
 
-A la pàgina de desafiaments, l'usuari pot accedir al llistat de desafiaments. Aquests es poden filtrar al menú lateral per:
+A la pàgina de reptes, l'usuari pot accedir al llistat de reptes. Aquests es poden filtrar al menú lateral per:
 - Llenguatge: Javascript, Java, Python i PHP.
 - Dificultat: Fàcil, Mitjà i Difícil.
 - Progrés: No començats, Falta completar i Completats.
 
 Aquest llistat també es pot ordenar per popularitat o data.
 
-#### 2. Detall i Opcions d'un Desafiament
+#### 2. Detall i Opcions d'un repte
 
-En fer clic a un desafiament, s'accedeix al detall d'aquest. Hi ha quatre pestanyes:
+En fer clic a un repte, s'accedeix al detall d'aquest. Hi ha quatre pestanyes:
 
-- Detalls: Es mostra l'explicació del desafiament. Quan s'ha fet login es mostra un editor de codi i mitjançant un botó de verificació es mostra o s'amaga el text explicatiu.
-- Solucions: Es mostren solucions d'altres usuaris a aquest mateix desafiament.
-- Recursos: S'ofereixen recursos que poden ajudar a la resolució del desafiament.
-- Relacionat: Es mostren altres desafiaments amb característiques similars.
+- Detalls: Es mostra l'explicació del repte. Quan s'ha fet login es mostra un editor de codi i mitjançant un botó de verificació es mostra o s'amaga el text explicatiu.
+- Solucions: Es mostren solucions d'altres usuaris a aquest mateix repte.
+- Recursos: S'ofereixen recursos que poden ajudar a la resolució del repte.
+- Relacionat: Es mostren altres reptes amb característiques similars.
 
-Per poder enviar la solució del desafiament s'ha de fer login o registrar-se si no s'ha fet prèviament.
+Per poder enviar la solució del repte s'ha de fer login o registrar-se si no s'ha fet prèviament.
 
-Per poder veure les solucions del desafiament d'altres participants l'usuari ha d'haver enviat prèviament la solució d'aquest desafiament.
+Per poder veure les solucions del repte d'altres participants l'usuari ha d'haver enviat prèviament la solució d'aquest repte.
 
 ### Instal·lació
 
@@ -71,33 +71,33 @@ El `StarterComponent` es troba al fitxer `starter.component.ts`. És responsable
 
  **_Funcionalitat_**
 
-El `StarterComponent` s'encarrega de la gestió dels desafiaments (challenges) a l'aplicació. Aquest component interactua amb el servei `StarterService` per obtenir els desafiaments i manejar la paginació dels mateixos.
+El `StarterComponent` s'encarrega de la gestió dels reptes (challenges) a l'aplicació. Aquest component interactua amb el servei `StarterService` per obtenir els reptes i manejar la paginació dels mateixos.
 
-A més, aquest component també maneja la funcionalitat de filtrat dels desafiaments. Els filtres es manegen a través del component `FiltersModalComponent`, que s'obre quan s'invoca el mètode `openModal()`.
+A més, aquest component també maneja la funcionalitat de filtrat dels reptes. Els filtres es manegen a través del component `FiltersModalComponent`, que s'obre quan s'invoca el mètode `openModal()`.
 
 #### ChallengeComponent
 
-El component `ChallengeComponent` es troba al fitxer `challenge.component.ts`. S'encarrega de manejar i presentar els detalls d'un desafiament específic a l'aplicació.
+El component `ChallengeComponent` es troba al fitxer `challenge.component.ts`. S'encarrega de manejar i presentar els detalls d'un repte específic a l'aplicació.
 
 **_Funcionalitat_**
 
-El propòsit principal del `ChallengeComponent` és carregar i mostrar els detalls d'un desafiament específic. Això inclou informació com el títol del desafiament, la data de creació, el nivell de dificultat, els detalls del desafiament, les solucions proposades i els llenguatges de programació permesos per al desafiament.
+El propòsit principal del `ChallengeComponent` és carregar i mostrar els detalls d'un repte específic. Això inclou informació com el títol del repte, la data de creació, el nivell de dificultat, els detalls del repte, les solucions proposades i els llenguatges de programació permesos per al repte.
 
 #### ChallengeCardComponent
 
-El component `ChallengeCardComponent` es troba al fitxer `challenge-card.component.ts`. S'utilitza per mostrar la informació d'un desafiament en una targeta.
+El component `ChallengeCardComponent` es troba al fitxer `challenge-card.component.ts`. S'utilitza per mostrar la informació d'un repte en una targeta.
 
 **_Funcionalitat_**
 
-El component `ChallengeCardComponent` s'utilitza per mostrar la informació d'un desafiament en una targeta en el lloc de l'aplicació on es necessiti. Cada targeta conté el títol del desafiament, els llenguatges de programació associats, la data de creació, el nivell de dificultat i la popularitat del desafiament. En fer clic en una targeta, l'usuari és redirigit a la pàgina de detalls del desafiament corresponent.
+El component `ChallengeCardComponent` s'utilitza per mostrar la informació d'un repte en una targeta en el lloc de l'aplicació on es necessiti. Cada targeta conté el títol del repte, els llenguatges de programació associats, la data de creació, el nivell de dificultat i la popularitat del repte. En fer clic en una targeta, l'usuari és redirigit a la pàgina de detalls del repte corresponent.
 
 #### ChallengeInfoComponent
 
-El component `ChallengeInfoComponent` es troba al fitxer `challenge-info.component.ts`. Aquest component és part del mòdul de desafiaments i s'utilitza per mostrar informació detallada sobre un desafiament específic.
+El component `ChallengeInfoComponent` es troba al fitxer `challenge-info.component.ts`. Aquest component és part del mòdul de reptes i s'utilitza per mostrar informació detallada sobre un repte específic.
 
 **_Funcionalitat_**
 
-El component `ChallengeInfoComponent` s'utilitza per mostrar informació detallada sobre un desafiament específic. Això inclou la descripció del desafiament, exemples, notes, popularitat, llenguatges de programació permesos i solucions. A més, permet a l'usuari enviar una solució al desafiament i veure els desafiaments relacionats.
+El component `ChallengeInfoComponent` s'utilitza per mostrar informació detallada sobre un repte específic. Això inclou la descripció del repte, exemples, notes, popularitat, llenguatges de programació permesos i solucions. A més, permet a l'usuari enviar una solució al repte i veure els reptes relacionats.
 
 #### Diagrama Layout 'ITA Challenges'
 A continuació es representa l'estructura i disposició dels components clau de l'aplicació:
@@ -151,4 +151,3 @@ Troba instruccions detallades sobre com desplegar l'aplicació ITA Challenges al
 ### FAQs
 
 Explora respostes a preguntes freqüents sobre el projecte ITA Challenges al fitxer [README.md](https://github.com/IT-Academy-BCN/ita-challenges-frontend).
-
