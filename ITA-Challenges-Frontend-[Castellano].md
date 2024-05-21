@@ -102,7 +102,16 @@ En el siguiente gráfico se detallan los servicios que conforman la aplicación:
 ### Interceptors (Eli)
 
 
-### Helpers (Eli)
+### Helpers
+#### Cookie Encryption Helper
+Se utiliza API Web Crypto para encriptar y desencriptar cookies. Cuando se ejecuta, genera una clave secreta utilizando la contraseña proporcionada en el entorno y la almacena. Sus métodos son los siguientes:
+
+- _generateSecretKey:_ Genera una clave secreta utilizando el algoritmo PBKDF2 y la devuelve. La clave se deriva de la contraseña proporcionada, utilizando un hash SHA-256 y 1000 iteraciones.
+
+- _setSecureCookie:_ Encripta el valor de la cookie utilizando la clave secreta y el algoritmo AES-GCM, y luego guarda la cookie encriptada. El valor encriptado se convierte en una cadena utilizando la función btoa antes de ser almacenado.
+
+- _getSecureCookie:_ Obtiene la cookie encriptada, la desencripta utilizando la clave secreta y el algoritmo AES-GCM, y luego devuelve el valor original de la cookie.
+
 
 ### API's consumidas
   - [**ITA-Challenges**](http://dev.ita-challenges.eurecatacademy.org:9080/swagger-ui/index.html?urls.primaryName=Challenge%20OpenAPI%20Definition)
