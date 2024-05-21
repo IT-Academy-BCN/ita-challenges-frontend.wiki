@@ -109,15 +109,13 @@ En el siguiente gráfico se detallan los servicios que conforman la aplicación:
       
     Mantiene el repositorio de retos de programación y permite a los usuarios aportar y validar soluciones a los retos propuestos. 
 
-  - **ITA-Wiki**
+  - [**ITA-Wiki**](https://dev.itawiki.eurecatacademy.org/api/v1/api-docs)
       
-    Proporciona recursos en diferentes lenguajes.
-    Puedes encontrar más información sobre esta API en el siguiente [enlace](https://dev.itawiki.eurecatacademy.org/api/v1/api-docs).
+    Proporciona recursos de programación en diferentes lenguajes.
 
-  - **ITA-SSO**
+  - [**ITA-SSO**](https://dev.sso.itawiki.eurecatacademy.org/api/v1/api-docs)
 
-   Gestion de usuarios. 
-   Puedes encontrar más información sobre esta API en el siguiente [enlace](https://dev.sso.itawiki.eurecatacademy.org/api/v1/api-docs).
+    Gestion de usuarios. 
 
 
 ### Testing
