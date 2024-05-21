@@ -135,7 +135,9 @@ En el siguiente gráfico se detallan los servicios que conforman la aplicación:
 
 </div>
 
-### Interceptors (Eli)
+### Interceptors
+#### JWT Interceptor
+JwtInterceptor  implementa la interfaz HttpInterceptor de Angular. Se utiliza para interceptar y potencialmente modificar las solicitudes HTTP en la aplicación. Obtiene el  token de autenticación de TokenService y verifica si la URL de la solicitud se corresponde con la definida en el entorno. Si ambas condiciones se cumplen, envía la solicitud sin modificaciones.
 
 
 ### Helpers
