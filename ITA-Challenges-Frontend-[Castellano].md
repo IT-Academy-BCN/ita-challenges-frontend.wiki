@@ -91,6 +91,7 @@ En el siguiente gráfico se detallan los elementos que conforman la aplicación:
 
 
 ### Services
+En el siguiente gráfico se detallan los servicios que conforman la aplicación:
 
 <div align="center">
 
