@@ -86,7 +86,7 @@ En el siguiente gráfico se detallan los elementos que conforman la aplicación:
 </div>
 
 
-### Components (Joaquin)
+### Components
   - Análisis de distintos componentes
 
 Este proyecto se basa en una arquitectura de componentes. Cada componente tiene su propia responsabilidad y puede ser reutilizado en diferentes partes del proyecto. Se describen los más relevantes para el proyecto
