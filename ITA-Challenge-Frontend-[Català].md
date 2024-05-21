@@ -1,6 +1,6 @@
 ## Projecte de Desafiament
 
-ITA Challenges és una aplicació de la plataforma educativa IT Academy, dissenyada perquè els alumnes accedeixin a desafiaments de programació, participin en activitats educatives i segueixin el seu progrés, amb la finalitat de millorar les seves habilitats de programació. Desenvolupada pels Juniors Developers de IT Academy, l'aplicació ofereix una interfície intuitiva i eficient.
+ITA Challenges és una aplicació de la plataforma educativa IT Academy, dissenyada perquè els alumnes accedeixin a reptes de programació, participin en activitats educatives i segueixin el seu progrés, amb la finalitat de millorar les seves habilitats de programació. Desenvolupada pels Juniors Developers de IT Academy, l'aplicació ofereix una interfície intuitiva i eficient.
 
 Aquesta eina està dirigida a desenvolupadors i altres professionals de la comunitat IT Academy, incloent-hi alumnes que busquen perfeccionar les seves habilitats i mentors que proporcionen orientació i feedback. ITA Challenges fomenta l'aprenentatge continu i el desenvolupament tècnic a través de desafiaments estructurats per nivells de dificultat i tipus de llenguatge.
 
