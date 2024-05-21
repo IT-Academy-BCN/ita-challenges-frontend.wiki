@@ -89,7 +89,7 @@ En el siguiente gráfico se detallan los elementos que conforman la aplicación:
 ### Components
 Este proyecto se basa en una arquitectura de componentes. Cada componente tiene su propia responsabilidad y puede ser reutilizado en diferentes partes del proyecto. Se describen los más relevantes para el proyecto
 
-### StarterComponent
+#### StarterComponent
 
 El `StarterComponent` se encuentra en el archivo `starter.component.ts`. Es responsable de la funcionalidad inicial de la aplicación y maneja la lógica principal de la página de inicio.
 
@@ -99,7 +99,7 @@ El `StarterComponent`  Se encarga de la gestión de los desafíos (challenges) e
 
 Además, este componente también maneja la funcionalidad de filtrado de los desafíos. Los filtros se manejan a través del componente `FiltersModalComponent`, que se abre cuando se invoca el método `openModal()`.
 
-### ChallengeComponent
+#### ChallengeComponent
 
 El componente `ChallengeComponent` se encuentra en el archivo `challenge.component.ts`. Se encarga de manejar y presentar los detalles de un desafío específico en la aplicación.
 
@@ -107,7 +107,7 @@ El componente `ChallengeComponent` se encuentra en el archivo `challenge.compone
 
 El propósito principal de `ChallengeComponent` es cargar y mostrar los detalles de un desafío específico. Esto incluye información como el título del desafío, la fecha de creación, el nivel de dificultad, los detalles del desafío, las soluciones propuestas y los lenguajes de programación permitidos para el desafío.
 
-### ChallengeCardComponent
+#### ChallengeCardComponent
 
 El componente `ChallengeCardComponent` se encuentra en el archivo `challenge-card.component.ts`. Se utiliza para mostrar la información de un desafío en una tarjeta.
 
