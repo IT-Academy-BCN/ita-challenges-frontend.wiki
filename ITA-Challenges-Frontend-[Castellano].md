@@ -114,7 +114,7 @@ El componente `ChallengeInfoComponent` se encuentra en el archivo `challenge-inf
 
 El componente `ChallengeInfoComponent` se utiliza para mostrar información detallada sobre un desafío específico. Esto incluye la descripción del desafío, ejemplos, notas, popularidad, lenguajes de programación permitidos y soluciones. Además, permite al usuario enviar una solución al desafío y ver los desafíos relacionados.
 
-![components-ita-challenges](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/113106963/2c6c38f9-3cda-4213-b3d2-943f43ed6786)
+![components-ita-challenges](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/113106963/7e63623d-502f-4e75-8fa1-6132eb0cf780)
 
 
 #### Diagrama Layout 'ITA Challenges'
