@@ -93,7 +93,7 @@ Este proyecto se basa en una arquitectura de componentes. Cada componente tiene 
 
 El `StarterComponent` se encuentra en el archivo `starter.component.ts`. Es responsable de la funcionalidad inicial de la aplicación y maneja la lógica principal de la página de inicio.
 
- **Funcionalidad**
+ **_Funcionalidad_**
 
 El `StarterComponent`  Se encarga de la gestión de los desafíos (challenges) en la aplicación. Este componente interactúa con el servicio `StarterService` para obtener los desafíos y manejar la paginación de los mismos.
 
@@ -103,7 +103,7 @@ Además, este componente también maneja la funcionalidad de filtrado de los des
 
 El componente `ChallengeComponent` se encuentra en el archivo `challenge.component.ts`. Se encarga de manejar y presentar los detalles de un desafío específico en la aplicación.
 
-**Funcionalidad**
+**_Funcionalidad_**
 
 El propósito principal de `ChallengeComponent` es cargar y mostrar los detalles de un desafío específico. Esto incluye información como el título del desafío, la fecha de creación, el nivel de dificultad, los detalles del desafío, las soluciones propuestas y los lenguajes de programación permitidos para el desafío.
 
@@ -111,7 +111,7 @@ El propósito principal de `ChallengeComponent` es cargar y mostrar los detalles
 
 El componente `ChallengeCardComponent` se encuentra en el archivo `challenge-card.component.ts`. Se utiliza para mostrar la información de un desafío en una tarjeta.
 
-**Funcionalidad**
+**_Funcionalidad_**
 
 El componente `ChallengeCardComponent` se utiliza para mostrar la información de un desafío en una tarjeta en el lugar de la aplicación donde se necesite. Cada tarjeta contiene el título del desafío, los lenguajes de programación asociados, la fecha de creación, el nivel de dificultad y la popularidad del desafío. Al hacer clic en una tarjeta, el usuario es redirigido a la página de detalles del desafío correspondiente. 
 
@@ -119,7 +119,7 @@ El componente `ChallengeCardComponent` se utiliza para mostrar la información d
 
 El componente `ChallengeInfoComponent` se encuentra en el archivo `challenge-info.component.ts`. Este componente es parte del módulo de desafíos y se utiliza para mostrar información detallada sobre un desafío específico.
 
-**Funcionalidad**
+**_Funcionalidad_**
 
 El componente `ChallengeInfoComponent` se utiliza para mostrar información detallada sobre un desafío específico. Esto incluye la descripción del desafío, ejemplos, notas, popularidad, lenguajes de programación permitidos y soluciones. Además, permite al usuario enviar una solución al desafío y ver los desafíos relacionados.
 
@@ -142,11 +142,11 @@ JwtInterceptor  implementa la interfaz HttpInterceptor de Angular. Se utiliza
 #### Cookie Encryption Helper
 Se utiliza API Web Crypto para encriptar y desencriptar cookies. Cuando se ejecuta, genera una clave secreta utilizando la contraseña proporcionada en el entorno y la almacena. Sus métodos son los siguientes:
 
-- _generateSecretKey:_ Genera una clave secreta utilizando el algoritmo PBKDF2 y la devuelve. La clave se deriva de la contraseña proporcionada, utilizando un hash SHA-256 y 1000 iteraciones.
+- **_generateSecretKey:_** Genera una clave secreta utilizando el algoritmo PBKDF2 y la devuelve. La clave se deriva de la contraseña proporcionada, utilizando un hash SHA-256 y 1000 iteraciones.
 
-- _setSecureCookie:_ Encripta el valor de la cookie utilizando la clave secreta y el algoritmo AES-GCM, y luego guarda la cookie encriptada. El valor encriptado se convierte en una cadena utilizando la función btoa antes de ser almacenado.
+- **_setSecureCookie:_** Encripta el valor de la cookie utilizando la clave secreta y el algoritmo AES-GCM, y luego guarda la cookie encriptada. El valor encriptado se convierte en una cadena utilizando la función btoa antes de ser almacenado.
 
-- _getSecureCookie:_ Obtiene la cookie encriptada, la desencripta utilizando la clave secreta y el algoritmo AES-GCM, y luego devuelve el valor original de la cookie.
+- **_getSecureCookie:_** Obtiene la cookie encriptada, la desencripta utilizando la clave secreta y el algoritmo AES-GCM, y luego devuelve el valor original de la cookie.
 
 
 ### API's consumidas
