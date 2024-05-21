@@ -107,10 +107,10 @@ En el siguiente gráfico se detallan los servicios que conforman la aplicación:
 ### API's consumidas (Francesc)
   - **ITA-Challenges**
       
-     Mantiene el repositorio de retos de programación, gestiona el registro y login de usuarios y su progreso, y permite a estos aportar 
-     y validar las soluciones a los retos propuestos. 
-     Puedes encontrar más información sobre esta API en el siguiente [enlace](http://dev.ita-challenges.eurecatacademy.org:9080/swagger- 
-     ui/index.html?urls.primaryName=Challenge%20OpenAPI%20Definition).
+Mantiene el repositorio de retos de programación, gestiona el registro y login de usuarios y su progreso, y permite a estos aportar 
+y validar las soluciones a los retos propuestos. 
+Puedes encontrar más información sobre esta API en el siguiente [enlace](http://dev.ita-challenges.eurecatacademy.org:9080/swagger- 
+ui/index.html?urls.primaryName=Challenge%20OpenAPI%20Definition).
 
   - **ITA-Wiki**
       
