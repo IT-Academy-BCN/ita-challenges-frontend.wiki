@@ -105,10 +105,9 @@ En el siguiente gráfico se detallan los servicios que conforman la aplicación:
 ### Helpers (Eli)
 
 ### API's consumidas (Francesc)
-  - **ITA-Challenges**
+  - [**ITA-Challenges**](http://dev.ita-challenges.eurecatacademy.org:9080/swagger-ui/index.html?urls.primaryName=Challenge%20OpenAPI%20Definition)
       
     Mantiene el repositorio de retos de programación y permite a los usuarios aportar y validar soluciones a los retos propuestos. 
-Puedes encontrar más información sobre esta API en el siguiente [enlace](http://dev.ita-challenges.eurecatacademy.org:9080/swagger-ui/index.html?urls.primaryName=Challenge%20OpenAPI%20Definition).
 
   - **ITA-Wiki**
       
