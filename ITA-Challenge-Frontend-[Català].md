@@ -57,7 +57,7 @@ Les directrius de codificació per al projecte ITA Challenges es troben detallad
 
 ### Arquitectura 'ITA Challenges'
 
-En el següent gràfic es detallen els elements que conformen l'aplicació:
+En la gràfica següent es detallen els elements que conformen l'aplicació:
 
 ![Arquitectura-'ITA-Challenges](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/113106963/2ee7e211-4596-47f6-84a4-da217383b297)
 
@@ -105,7 +105,7 @@ A continuació es representa l'estructura i disposició dels components clau de 
 ![new_layout_IT_challenge3](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/1706861/53a649f1-113d-43d9-a440-60a801cc2533)
 
 ### Serveis
-En el següent gràfic es detallen els serveis que conformen l'aplicació:
+En la gràfica següent es detallen els serveis que conformen l'aplicació:
 
 <div align="center">
 
