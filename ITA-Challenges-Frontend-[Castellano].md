@@ -5,6 +5,42 @@ Esta herramienta está dirigida a desarrolladores y otros profesionales de la co
 <hr>
 
 
+### Aspectos funcionales
+
+#### 1. Listado de retos
+
+En la página de retos, el usuario puede acceder al listado de retos. 
+Estos se pueden filtrar en el menú lateral por:
+* Lenguaje: Javascript, Java, Python i PHP.
+* Dificultad: Fácil, media y difícil.
+* Progreso: No empezados, Falta completar y Completados
+
+Este listado también se puede ordenar por popularidad o fecha.
+
+![figma-starter](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/1706861/17b9cccf-9684-4e64-b9ea-64079f25b8d2)
+
+#### 2. Detalle y opciones de un reto
+
+Al clicar un reto se accede al detalle de este reto. Hay cuatro pestañas:
+
+* Detalles: Se muestra la explicación del reto. Cuande se ha hecho login se muestra un editor de código y mediante un botón de check se muestra o se esconde el texto explicativo.
+
+* Soluciones: Se muestran soluciones de otros usuarios a este mismo reto.
+
+* Recursos: Se ofrecen recursos que pueden ayudar a la resolución del reto.
+
+* Relacionado: Es muestren otros retos con características similares. 
+
+Para poder enviar la solución del reto se ha de hacer login o registrarse si no se ha hecho previamente.
+
+Para poder ver las soluciones del reto de otros participantes el usuario ha de haber enviado previamente la solución de este reto.
+
+![figma-challenge](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/1706861/ad33bcc5-4949-42d8-b39a-34c0b3b799da)
+
+
+
+
+
 
 ### Instalación
 
@@ -126,57 +162,3 @@ Coding Guidelines (see README Guidelines)
 - Deployment (see README.md)
 
 - FAQs (see README.md)
-
-
-
-<hr>
-
-# Ita Challenges Frontend
-
-Ita Challenges es una pagina de retos de código para estudiantes de la It Academy. El objetivo es practicar código mediante retos que se dividen por niveles de dificultad y tipo de lenguaje. Una vez elegido el reto, se mostrará el detalle de este reto, el editor de código dónde escribir la respuesta, retos relacionados y, una vez enviada la solución, se mostraran soluciones a este reto realizadas por otros participantes. Cada usuario recibirá una puntuación de su respuesta y podrá hacer un seguimiento de su progreso en su perfil.
-
-* [Aspectos funcionales](#aspectosFuncionales)
-	- [Listado de retos](#llistatReptes)
-	- [Detalle y opciones  de un reto](#detallRepte)
-
-* [Aspectos técnicos](#aspectostecnicos)
-	- [Diagrama Layout 'Ita Challenge'](#layout)
-
-
-## <a name="aspectosFuncionales">Aspectos funcionales</a>
-
-## <a name="llistatReptes">Listado de retos</a>
-
-En la página de retos, el usuario puede acceder al listado de retos. 
-Estos se pueden filtrar en el menú lateral por:
-* Lenguaje: Javascript, Java, Python i PHP.
-* Dificultad: Fácil, media y difícil.
-* Progreso: No empezados, Falta completar y Completados
-
-Este listado también se puede ordenar por popularidad o fecha.
-
-![figma-starter](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/1706861/17b9cccf-9684-4e64-b9ea-64079f25b8d2)
-
-## <a name="detallRepte">Detalle y opciones de un reto</a>
-
-Al clicar un reto se accede al detalle de este reto. Hay cuatro pestañas:
-
-* Detalles: Se muestra la explicación del reto. Cuande se ha hecho login se muestra un editor de código y mediante un botón de check se muestra o se esconde el texto explicativo.
-
-* Soluciones: Se muestran soluciones de otros usuarios a este mismo reto.
-
-* Recursos: Se ofrecen recursos que pueden ayudar a la resolución del reto.
-
-* Relacionado: Es muestren otros retos con características similares. 
-
-Para poder enviar la solución del reto se ha de hacer login o registrarse si no se ha hecho previamente.
-
-Para poder ver las soluciones del reto de otros participantes el usuario ha de haber enviado previamente la solución de este reto.
-
-![figma-challenge](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/1706861/ad33bcc5-4949-42d8-b39a-34c0b3b799da)
-
-
-### <a name="layout">Diagrama Layout 'Ita Challenge'</a>
-
-![new_layout_IT_challenge3](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/1706861/53a649f1-113d-43d9-a440-60a801cc2533)
-
