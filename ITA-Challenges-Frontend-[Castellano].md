@@ -142,39 +142,3 @@ Encuentra instrucciones detalladas sobre cómo desplegar la aplicación ITA Chal
 
 Explora respuestas a preguntas frecuentes sobre el proyecto ITA Challenges en el archivo [README.md](https://github.com/IT-Academy-BCN/ita-challenges-frontend).
 
-
-<hr>
-
-# Nueva estructura para la WIKI:
-
-- Introduccion
-- Getting Started (Instalación y Configuración)
-    - Versiones empleadas
-    - See README para instalación, etc
-
-- Code Overview (Estructura del Proyecto)
-    - Estructura de folding, modulos , etc
-
-Coding Guidelines (see README Guidelines)
-
-- Components
-    - Análisis de distintos componentes
-
-- Services
-
-- Interceptors
-
-- Helpers
-
-- API's consumidas
-    - ITA-Challenges
-      * Permite obtener los retos de programación, asi como aportar y validar las soluciones que los usuarios proponen (http://dev.ita-challenges.eurecatacademy.org:9080/swagger-ui/index.html?urls.primaryName=Challenge%20OpenAPI%20Definition)
-
-    - ITA-Wiki
-    - ITA-SSO
-
-- Testing (see README.md)
-
-- Deployment (see README.md)
-
-- FAQs (see README.md)
