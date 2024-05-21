@@ -6,6 +6,8 @@ Esta herramienta está dirigida a desarrolladores y otros profesionales de la co
 
 
 ### Aspectos funcionales
+Para más detalles sobre los aspectos funcionales de la aplicación, están detallados en el siguiente enlace: [Diseño en Figma](https://www.figma.com/design/DynJHHUlOiqx3F5h9dtvAW/Projectes-IT-Academy?node-id=0-1&t=O8rjQCWiqog7cQn8-0).
+
 
 #### 1. Listado de retos
 
@@ -17,7 +19,7 @@ Estos se pueden filtrar en el menú lateral por:
 
 Este listado también se puede ordenar por popularidad o fecha.
 
-![figma-starter](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/1706861/17b9cccf-9684-4e64-b9ea-64079f25b8d2)
+
 
 #### 2. Detalle y opciones de un reto
 
@@ -34,9 +36,6 @@ Al clicar un reto se accede al detalle de este reto. Hay cuatro pestañas:
 Para poder enviar la solución del reto se ha de hacer login o registrarse si no se ha hecho previamente.
 
 Para poder ver las soluciones del reto de otros participantes el usuario ha de haber enviado previamente la solución de este reto.
-
-![figma-challenge](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/1706861/ad33bcc5-4949-42d8-b39a-34c0b3b799da)
-
 
 
 
@@ -71,13 +70,8 @@ Las directrices de codificación para el proyecto ITA Challenges se encuentran d
 ### Estructura del Proyecto
 ITA Challenges se ha basado en un layout que cumple con los estándares del desarrollo web y ha sido creado con una arquitectura escalable.
 
-#### 1. Diagrama Layout 'ITA Challenges'
-A continuación se representa la estructura y disposición de los componentes clave de la aplicación:
 
-![new_layout_IT_challenge3](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/1706861/53a649f1-113d-43d9-a440-60a801cc2533)
-
-
-#### 2. Arquitectura 'ITA Challenges'
+#### Arquitectura 'ITA Challenges'
 En el siguiente gráfico se detallan los elementos que conforman la aplicación:
 <div align="center">
 
@@ -122,6 +116,11 @@ El componente `ChallengeInfoComponent` se encuentra en el archivo `challenge-inf
 **_Funcionalidad_**
 
 El componente `ChallengeInfoComponent` se utiliza para mostrar información detallada sobre un desafío específico. Esto incluye la descripción del desafío, ejemplos, notas, popularidad, lenguajes de programación permitidos y soluciones. Además, permite al usuario enviar una solución al desafío y ver los desafíos relacionados.
+
+#### Diagrama Layout 'ITA Challenges'
+A continuación se representa la estructura y disposición de los componentes clave de la aplicación:
+
+![new_layout_IT_challenge3](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/1706861/53a649f1-113d-43d9-a440-60a801cc2533)
 
 
 ### Services
