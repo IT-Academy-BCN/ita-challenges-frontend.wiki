@@ -68,7 +68,6 @@ Las directrices de codificación para el proyecto ITA Challenges se encuentran d
 
 
 ### Estructura del Proyecto
-ITA Challenges se ha basado en un layout que cumple con los estándares del desarrollo web y ha sido creado con una arquitectura escalable.
 
 
 #### Arquitectura 'ITA Challenges'
