@@ -101,6 +101,9 @@ The `ChallengeInfoComponent` is located in the `challenge-info.component.ts` fil
 
 The `ChallengeInfoComponent` is used to display detailed information about a specific challenge. This includes the challenge description, examples, notes, popularity, allowed programming languages, and solutions. Additionally, it allows the user to submit a solution to the challenge and view related challenges.
 
+![components-ita-challenges](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/113106963/a22ffd04-ba1f-487b-985c-6c58b98a080c)
+
+
 #### ITA Challenges Layout Diagram
 The following diagram represents the structure and layout of the key components of the application:
 
