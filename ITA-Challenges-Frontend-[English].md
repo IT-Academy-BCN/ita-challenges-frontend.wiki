@@ -54,7 +54,7 @@ For more details on the specific dependencies and their versions, see the projec
 
 ### Coding Guidelines
 
-The coding guidelines for the ITA Challenges project are detailed in the [GUIDELINES_EN.md](https://github.com/IT-Academy-BCN/ita-challenges-frontend/blob/develop/GUIDELINES.md) file.
+The coding guidelines for the ITA Challenges project are detailed in the [GUIDELINES.md](https://github.com/IT-Academy-BCN/ita-challenges-frontend/blob/develop/GUIDELINES.md) file.
 
 ### ITA Challenges Architecture
 The following diagram details the elements that make up the application:
