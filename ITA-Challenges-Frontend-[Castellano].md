@@ -92,6 +92,7 @@ En el siguiente gráfico se detallan los elementos que conforman la aplicación:
 
 ### Services
 
+![services-ita-challenges](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/113106963/33e5ed80-c3e4-4c13-974e-fbfaaa7f0923)
 
 ### Interceptors (Eli)
 
