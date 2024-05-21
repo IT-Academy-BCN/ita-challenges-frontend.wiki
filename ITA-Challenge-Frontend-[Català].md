@@ -99,8 +99,9 @@ El component `ChallengeInfoComponent` es troba al fitxer `challenge-info.compone
 
 El component `ChallengeInfoComponent` s'utilitza per mostrar informació detallada sobre un repte específic. Això inclou la descripció del repte, exemples, notes, popularitat, llenguatges de programació permesos i solucions. A més, permet a l'usuari enviar una solució al repte i veure els reptes relacionats.
 
+![components-ita-challenges](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/113106963/f8d1db6e-27d8-4e39-9c61-b8f1c2f4cee9)
 
-![components-ita-challenges](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/113106963/5e700002-1ba6-4816-9e16-63109e160838)
+
 
 #### Diagrama Layout 'ITA Challenges'
 A continuació es representa l'estructura i disposició dels components clau de l'aplicació:
