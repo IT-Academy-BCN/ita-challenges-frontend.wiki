@@ -72,10 +72,7 @@ Las directrices de codificación para el proyecto ITA Challenges se encuentran d
 En el siguiente gráfico se detallan los elementos que conforman la aplicación:
 <div align="center">
 
-
 ![Arquitectura-'ITA-Challenges](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/113106963/435d3e10-a293-4a05-9d29-c43a66802fb8)
-
-
 
 </div>
 
@@ -123,9 +120,12 @@ El componente `ChallengeInfoComponent` se utiliza para mostrar información deta
 #### Diagrama Layout 'ITA Challenges'
 A continuación se representa la estructura y disposición de los componentes clave de la aplicación:
 
-![new_layout_IT_challenge3](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/1706861/53a649f1-113d-43d9-a440-60a801cc2533)
 
+<div align="center">
 
+![components-ita-challenges](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/113106963/6b99aaf7-797e-4c38-8fea-c6536e416673)
+
+</div>
 
 ### Services
 En el siguiente gráfico se detallan los servicios que conforman la aplicación:
