@@ -72,7 +72,10 @@ Las directrices de codificación para el proyecto ITA Challenges se encuentran d
 En el siguiente gráfico se detallan los elementos que conforman la aplicación:
 <div align="center">
 
-![Arquitectura-'ITA-Challenges](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/113106963/2ee7e211-4596-47f6-84a4-da217383b297)
+
+![Arquitectura-'ITA-Challenges](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/113106963/435d3e10-a293-4a05-9d29-c43a66802fb8)
+
+
 
 </div>
 
