@@ -59,7 +59,11 @@ Les directrius de codificació per al projecte ITA Challenges es troben detallad
 
 En la gràfica següent es detallen els elements que conformen l'aplicació:
 
-![Arquitectura-'ITA-Challenges](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/113106963/2ee7e211-4596-47f6-84a4-da217383b297)
+<div align="center">
+
+![Arquitectura-'ITA-Challenges](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/113106963/435d3e10-a293-4a05-9d29-c43a66802fb8)
+
+</div>
 
 ### Components
 
@@ -99,8 +103,11 @@ El component `ChallengeInfoComponent` es troba al fitxer `challenge-info.compone
 
 El component `ChallengeInfoComponent` s'utilitza per mostrar informació detallada sobre un repte específic. Això inclou la descripció del repte, exemples, notes, popularitat, llenguatges de programació permesos i solucions. A més, permet a l'usuari enviar una solució al repte i veure els reptes relacionats.
 
-![components-ita-challenges](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/113106963/f8d1db6e-27d8-4e39-9c61-b8f1c2f4cee9)
+<div align="center">
 
+![components-ita-challenges](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/113106963/8e1e62b7-f05f-40ae-a183-92ec46a22aec)
+
+</div>
 
 
 #### Diagrama Layout 'ITA Challenges'
