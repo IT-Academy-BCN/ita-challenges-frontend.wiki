@@ -60,9 +60,10 @@ The coding guidelines for the ITA Challenges project are detailed in the [GUIDEL
 The following diagram details the elements that make up the application:
 <div align="center">
 
-![Arquitectura-'ITA-Challenges](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/113106963/2ee7e211-4596-47f6-84a4-da217383b297)
+![Arquitectura-'ITA-Challenges](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/113106963/435d3e10-a293-4a05-9d29-c43a66802fb8)
 
 </div>
+
 
 ### Components
 This project is based on a component architecture. Each component has its own responsibility and can be reused in different parts of the project. The most relevant components for the project are described below.
@@ -101,8 +102,11 @@ The `ChallengeInfoComponent` is located in the `challenge-info.component.ts` fil
 
 The `ChallengeInfoComponent` is used to display detailed information about a specific challenge. This includes the challenge description, examples, notes, popularity, allowed programming languages, and solutions. Additionally, it allows the user to submit a solution to the challenge and view related challenges.
 
-![components-ita-challenges](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/113106963/bd2108ae-efba-4700-a9d0-74cd6a8c5918)
+<div align="center">
 
+![components-ita-challenges](https://github.com/IT-Academy-BCN/ita-challenges-frontend/assets/113106963/8e1e62b7-f05f-40ae-a183-92ec46a22aec)
+
+</div>
 
 #### ITA Challenges Layout Diagram
 The following diagram represents the structure and layout of the key components of the application:
