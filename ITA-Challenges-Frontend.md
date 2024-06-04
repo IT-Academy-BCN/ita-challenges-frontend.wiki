@@ -1,5 +1,3 @@
-# ITA Challenges Frontend
-
 🌐
 - [Català](https://github.com/IT-Academy-BCN/ita-challenges-frontend/wiki/ITA-Challenges-Frontend-%5B-Catal%C3%A0%5D)
 - [Castellano](https://github.com/IT-Academy-BCN/ita-challenges-frontend/wiki/ITA-Challenges-Frontend-%5BCastellano%5D)
