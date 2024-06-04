@@ -6,7 +6,7 @@ Esta herramienta está dirigida a desarrolladores y otros profesionales de la co
 
 
 ### Aspectos funcionales
-Para más detalles sobre los aspectos funcionales de la aplicación, están detallados en el siguiente enlace: [Diseño en Figma](https://www.figma.com/design/DynJHHUlOiqx3F5h9dtvAW/Projectes-IT-Academy?node-id=1-4&t=aGFZqvSBNWlH72rb-0).
+Para más detalles sobre los aspectos funcionales de la aplicación, están detallados en el siguiente enlace: [Diseño en Figma](https://www.figma.com/design/DynJHHUlOiqx3F5h9dtvAW/Projectes-IT-Academy?node-id=1-4).
 
 
 #### 1. Listado de retos
