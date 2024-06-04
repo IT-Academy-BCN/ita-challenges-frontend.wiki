@@ -5,7 +5,7 @@ This tool is aimed at developers and other professionals in the IT Academy commu
 <hr>
 
 ### Functional Aspects
-For more details on the functional aspects of the application, see the following link: [Figma Design](https://www.figma.com/design/DynJHHUlOiqx3F5h9dtvAW/Projectes-IT-Academy?node-id=1-4&t=aGFZqvSBNWlH72rb-0).
+For more details on the functional aspects of the application, see the following link: [Figma Design](https://www.figma.com/design/DynJHHUlOiqx3F5h9dtvAW/Projectes-IT-Academy?node-id=1-4).
 
 #### 1. Challenge List
 
