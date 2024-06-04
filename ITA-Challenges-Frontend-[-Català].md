@@ -8,7 +8,7 @@ Aquesta eina està dirigida a desenvolupadors i altres professionals de la comun
 
 ### Aspectes Funcionals
 
-Per a més detalls sobre els aspectes funcionals de l'aplicació, estan detallats en el següent enllaç: [Disseny a Figma](https://www.figma.com/design/DynJHHUlOiqx3F5h9dtvAW/Projectes-IT-Academy?node-id=1-4&t=aGFZqvSBNWlH72rb-0).
+Per a més detalls sobre els aspectes funcionals de l'aplicació, estan detallats en el següent enllaç: [Disseny a Figma](https://www.figma.com/design/DynJHHUlOiqx3F5h9dtvAW/Projectes-IT-Academy?node-id=1-4).
 
 #### 1. Llistat de Reptes
 
