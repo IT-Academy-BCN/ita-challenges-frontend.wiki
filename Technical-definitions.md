@@ -1,15 +1,3 @@
-🌐
-
-- [Català](https://github.com/IT-Academy-BCN/ita-challenges-frontend/wiki/ITA-Challenges-Frontend-%5B-Catal%C3%A0%5D)
-
-- [Castellano](https://github.com/IT-Academy-BCN/ita-challenges-frontend/wiki/ITA-Challenges-Frontend-%5BCastellano%5D)
-
-- [English](https://github.com/IT-Academy-BCN/ita-challenges-frontend/wiki/ITA-Challenges-Frontend-%5BEnglish%5D)
-
-
-<br>
-<br>
-
 📂
 
 - [endpoints.xlsx](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/14494146/endpoints.xlsx)
