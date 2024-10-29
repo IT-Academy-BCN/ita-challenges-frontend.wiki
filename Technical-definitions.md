@@ -28,3 +28,6 @@ Files
 * [bookmark.user.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/14010606/bookmark.user.out.txt)
 * [bookmarks.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/14507284/bookmarks.out.txt)
 * [version.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/14493903/version.out.txt)
+* [user.statistic-list.out.txt](https://github.com/user-attachments/files/17555531/user.statistic-list.out.txt)
+* [user.statistics.out.txt](https://github.com/user-attachments/files/17555532/user.statistics.out.txt)
+
