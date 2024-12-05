@@ -1,6 +1,6 @@
 Folder
 
-[endpoints.xlsx](https://github.com/user-attachments/files/17555417/endpoints.xlsx)
+[endpoints.xlsx](https://github.com/user-attachments/files/18021556/endpoints.xlsx)
 
 
 
