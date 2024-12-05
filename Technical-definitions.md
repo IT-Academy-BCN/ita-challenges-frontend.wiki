@@ -22,7 +22,7 @@ Files
 * [solutions.user.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/13296017/solutions.user.txt)
 * [score.in.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/13306191/score.in.txt)
 * [score.out.txt](https://github.com/user-attachments/files/15547060/score.out.txt)
-* [user.score.out.txt](https://github.com/user-attachments/files/16374502/user.score.out.txt)
+* [user.score.out.txt](https://github.com/user-attachments/files/18021565/user.score.out.txt)
 * [statistics.user.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/13949150/statistics.user.out.txt)
 * [bookmark.user.in.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/14010605/bookmark.user.in.txt)
 * [bookmark.user.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/14010606/bookmark.user.out.txt)
